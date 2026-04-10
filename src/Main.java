@@ -2,9 +2,10 @@ public class Main {
     public static void main(String[] args) {
 //Task1
         System.out.println("Задание 1");
-        for (int firstFriday = 7; firstFriday <= 31; firstFriday++) {
-            if (firstFriday % 7 == 0) {
-                System.out.println("Сегодня пятница, " + firstFriday + "-е число. Необходимо подготовить отчет");
+        int firstFriday = 7;
+        for (int e = 1; e <= 31; e++) {
+            if (e % firstFriday == 0) {
+                System.out.println("Сегодня пятница, " + e + "-е число. Необходимо подготовить отчет");
             }
         }
         //Task2
